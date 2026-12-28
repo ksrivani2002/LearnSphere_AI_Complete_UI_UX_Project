@@ -1,0 +1,3 @@
+# Prototype runs without Python packages.
+# PDFs were generated with ReportLab.
+reportlab>=4.0
